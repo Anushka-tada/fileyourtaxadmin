@@ -1,0 +1,25 @@
+.main-sidebar {
+  overflow-x: hidden; /* X-axis scrollbar completely hide */
+  overflow-y: auto; /* Y-axis pe scrolling allow */
+}
+
+.main-sidebar:hover {
+  overflow-y: auto; /* Scrollbar tabhi show hoga jab sidebar hover kare */
+}
+
+/* Custom Scrollbar */
+.main-sidebar::-webkit-scrollbar {
+  width: 10px;
+}
+
+.main-sidebar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.main-sidebar::-webkit-scrollbar-thumb {
+  background: #FFFFFF;
+  border-radius: 4px;
+  min-height: 30px; /* Scrollbar ka minimum height kam kiya */
+  max-height: 50px; /* Scrollbar ka max height */
+}
+
