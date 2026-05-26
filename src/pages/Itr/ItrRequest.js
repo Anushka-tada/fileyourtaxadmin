@@ -412,7 +412,7 @@ function ItrList() {
   const [deleteItem, setDeleteItem] = useState(null);
 
   // Fetch
- const fetchList = async () => {
+ const fetchList = useCallback(async () => {
   if (list.length === 0) setShowSkeleton(true);
 
   try {
@@ -424,11 +424,11 @@ function ItrList() {
   }
 
   setShowSkeleton(false);
-};
+}, [list.length]);
 
- useEffect(() => {
+useEffect(() => {
   fetchList();
-}, []);
+}, [fetchList]);
 
   // Filter + sort
   useEffect(() => {
