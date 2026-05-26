@@ -359,11 +359,11 @@ function Navbar({ onSidebarToggle }) {
 
         <div className="fyt-nb-right">
           {/* Messages */}
-          <button className="fyt-nb-btn" onClick={() => toggleDropdown("messages")} aria-label="Messages">
+          {/* <button className="fyt-nb-btn" onClick={() => toggleDropdown("messages")} aria-label="Messages">
             <i className="ti ti-mail" aria-hidden="true" />
             <span className="fyt-nb-badge" />
-          </button>
-          {openDropdown === "messages" && (
+          </button> */}
+          {/* {openDropdown === "messages" && (
             <div className="fyt-dropdown" style={{ right: 80 }}>
               <div className="fyt-dd-head">
                 Messages
@@ -396,14 +396,14 @@ function Navbar({ onSidebarToggle }) {
               ))}
               <div className="fyt-dd-footer">View all messages <i className="ti ti-arrow-right" style={{ fontSize: 11 }} /></div>
             </div>
-          )}
+          )} */}
 
           {/* Notifications */}
           <button className="fyt-nb-btn" onClick={() => toggleDropdown("notifs")} aria-label="Notifications">
             <i className="ti ti-bell" aria-hidden="true" />
             <span className="fyt-nb-badge" />
           </button>
-          {openDropdown === "notifs" && (
+          {/* {openDropdown === "notifs" && (
             <div className="fyt-dropdown" style={{ right: 44 }}>
               <div className="fyt-dd-head">
                 Notifications
@@ -438,7 +438,7 @@ function Navbar({ onSidebarToggle }) {
               ))}
               <div className="fyt-dd-footer">View all <i className="ti ti-arrow-right" style={{ fontSize: 11 }} /></div>
             </div>
-          )}
+          )} */}
 
           <div className="fyt-nb-divider" />
 
@@ -453,10 +453,10 @@ function Navbar({ onSidebarToggle }) {
           </div>
           {openDropdown === "profile" && (
             <div className="fyt-dropdown">
-              <div className="fyt-profile-head"><p>Logged in 5 min ago</p></div>
+              {/* <div className="fyt-profile-head"><p>Logged in 5 min ago</p></div>
               <a href="/profile" className="fyt-profile-item"><i className="ti ti-user" aria-hidden="true" /> Profile</a>
               <a href="/activities" className="fyt-profile-item"><i className="ti ti-bolt" aria-hidden="true" /> Activities</a>
-              <a href="/settings" className="fyt-profile-item"><i className="ti ti-settings" aria-hidden="true" /> Settings</a>
+              <a href="/settings" className="fyt-profile-item"><i className="ti ti-settings" aria-hidden="true" /> Settings</a> */}
               <div className="fyt-dd-divider" />
               <div className="fyt-profile-item logout" onClick={handleLogout}>
                 <i className="ti ti-logout" aria-hidden="true" /> Logout
