@@ -367,7 +367,18 @@ function Navbar({ onSidebarToggle }) {
             <div className="fyt-dropdown" style={{ right: 80 }}>
               <div className="fyt-dd-head">
                 Messages
-                <a href="#">Mark all read</a>
+               <button
+  type="button"
+  style={{
+    fontSize: "11px",
+    color: "#14b8a6",
+    background: "none",
+    border: "none",
+    cursor: "pointer"
+  }}
+>
+  Mark all read
+</button>
               </div>
               {[
                 { name: "Kusnaedi", msg: "Hello, Bro!", time: "10 hours ago", unread: true },
@@ -396,7 +407,18 @@ function Navbar({ onSidebarToggle }) {
             <div className="fyt-dropdown" style={{ right: 44 }}>
               <div className="fyt-dd-head">
                 Notifications
-                <a href="#">Mark all read</a>
+            <button
+  type="button"
+  style={{
+    fontSize: "11px",
+    color: "#14b8a6",
+    background: "none",
+    border: "none",
+    cursor: "pointer"
+  }}
+>
+  Mark all read
+</button>
               </div>
               {[
                 { icon: "ti-code", type: "", text: "Template update available", time: "2 min ago", unread: true },

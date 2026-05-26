@@ -216,7 +216,7 @@ function ViewDetailsModal({ itemId, onClose }) {
       }
       setLoading(false);
     })();
-  }, [itemId]);
+  }, [itemId, onClose]);
 
   const fd      = data?.financialDetails    || {};
   const bd      = data?.basicDetails        || data?.formData || {};
@@ -412,17 +412,23 @@ function ItrList() {
   const [deleteItem, setDeleteItem] = useState(null);
 
   // Fetch
-  const fetchList = useCallback(async () => {
-    if (list.length === 0) setShowSkeleton(true);
-    try {
-      const res  = await getItrRequestsServ();
-      setList(res?.data?.data || []);
-      setStatics(res?.data?.documentCount || null);
-    } catch { toast.error("Failed to load ITR requests."); }
-    setShowSkeleton(false);
-  }, []);
+ const fetchList = async () => {
+  if (list.length === 0) setShowSkeleton(true);
 
-  useEffect(() => { fetchList(); }, [fetchList]);
+  try {
+    const res = await getItrRequestsServ();
+    setList(res?.data?.data || []);
+    setStatics(res?.data?.documentCount || null);
+  } catch {
+    toast.error("Failed to load ITR requests.");
+  }
+
+  setShowSkeleton(false);
+};
+
+ useEffect(() => {
+  fetchList();
+}, []);
 
   // Filter + sort
   useEffect(() => {

@@ -34,7 +34,7 @@ function Login() {
     setLoading(true);
     try {
       const response = await loginServ({ email, password });
-      if (response?.data?.statusCode == "200") {
+      if (response?.data?.statusCode === 200) {
         toast.success(response?.data?.message || "Login successful!");
         localStorage.setItem("token", JSON.stringify(response?.data?.data?.token));
         localStorage.setItem("acediva_user", JSON.stringify(response?.data?.data));
